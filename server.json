@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-egypt-eta",
+  "description": "Egyptian Tax Authority (ETA) E-Invoice & E-Receipt canonicalization, SHA-256 UUID & EGP VAT/WHT MCP",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-egypt-eta",
+    "source": "github"
+  },
+  "websiteUrl": "https://nbra.in/tools/egypt-eta-einvoice",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nbra.in/mcp"
+    }
+  ]
+}

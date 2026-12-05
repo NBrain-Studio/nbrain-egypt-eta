@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use nbrain-egypt-eta in software or research, please cite it as below."
+type: software
+title: "nbrain-egypt-eta: Zero-Dependency Egyptian Tax Authority (ETA) E-Invoice & E-Receipt Canonicalization, UUID & MCP Engine"
+version: 1.0.0
+date-released: "2026-12-06"
+license: MIT
+url: "https://nbra.in/tools/egypt-eta-einvoice"
+repository-code: "https://github.com/NBrain-Studio/nbrain-egypt-eta"
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    website: "https://nadeembadr.com"
+    affiliation: "NBrain (nbra.in)"
+keywords:
+  - egypt-eta
+  - einvoicing
+  - ereceipt
+  - canonicalization
+  - sha256
+  - mcp
+  - model-context-protocol
+  - nbrain
+  - nadeem-badr

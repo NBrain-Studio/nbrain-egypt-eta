@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-egypt-eta"
+version = "1.0.0"
+description = "Zero-dependency Egyptian Tax Authority (ETA) E-Invoice v1.0 & E-Receipt v1.2 canonicalization, SHA-256 UUID, RIN, Decimal VAT/WHT & MCP server by NBrain."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Eng. Nadeem Mohamed Badr El-Din", email = "hi@nadeembadr.com"}
+]
+keywords = ["egypt", "eta", "einvoice", "ereceipt", "vat", "mcp", "nbrain"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.urls]
+Homepage = "https://nbra.in/tools/egypt-eta-einvoice"
+Documentation = "https://nadeembadr.com/solutions/zatca-phase-2-erp/"
+Repository = "https://github.com/NBrain-Studio/nbrain-egypt-eta"
+Author = "https://nadeembadr.com/about/"
+
+[project.scripts]
+nbrain-egypt-eta = "nbrain_egypt_eta.cli:main"
+nbrain-egypt-eta-mcp = "nbrain_egypt_eta.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
