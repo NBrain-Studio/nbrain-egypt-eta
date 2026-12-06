@@ -51,3 +51,10 @@ PYTHONPATH=src python -m unittest discover -s tests -v
 ## Citation & Author
 - **Author:** [Eng. Nadeem Mohamed Badr El-Din (`م. نديم محمد بدر الدين`)](https://nadeembadr.com/about/) — ORCID [`0009-0005-5836-2631`](https://orcid.org/0009-0005-5836-2631)
 - **Organization:** [NBrain (`منظومة إن برين`)](https://nbra.in/brand)
+
+## Supply-Chain Verified Installation
+
+```bash
+pip install "git+https://github.com/NBrain-Studio/nbrain-egypt-eta.git@v1.0.0"
+docker run -i --rm ghcr.io/nbrain-studio/nbrain-egypt-eta:1.0.0
+```
